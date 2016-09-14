@@ -1,0 +1,1 @@
+Solution of task 3 "Super Google, that finds the words", from SH++ school, Kropivnitsky, Ukraine. Written in C 
